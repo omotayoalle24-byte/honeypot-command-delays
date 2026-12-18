@@ -1,0 +1,25 @@
+{
+  "source": "Effect of Poisoned Commands in High-Interaction Honeypots, Appendix B.7 and B.8, p. 20",
+  "outcome": "Non-timeout session duration, in seconds",
+  "anova": {
+    "sessions": {
+      "between_ss": 185.585746, "between_df": 3,
+      "within_ss": 21362.902144, "within_df": 6556,
+      "f": 18.984626, "p": 2.960313e-12
+    },
+    "unique_ip": {
+      "between_ss": 15.187458, "between_df": 3,
+      "within_ss": 15915.032887, "within_df": 2885,
+      "f": 0.917703, "p": 0.431417
+    }
+  },
+  "tukey_columns": ["group_1_seconds", "group_2_seconds", "mean_2_minus_1", "lower_95", "upper_95", "reject_at_0.05"],
+  "tukey_sessions": [
+    [1, 2,  0.1864, -0.0126,  0.3854, false],
+    [1, 5, -0.0432, -0.2600,  0.1736, false],
+    [1, 0, -0.2635, -0.4141, -0.1130, true],
+    [2, 5, -0.2296, -0.4601,  0.0009, false],
+    [2, 0, -0.4499, -0.6196, -0.2802, true],
+    [5, 0, -0.2203, -0.4106, -0.0301, true]
+  ]
+}
